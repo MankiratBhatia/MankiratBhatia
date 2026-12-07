@@ -119,7 +119,7 @@ I enjoy building practical AI/ML applications and strengthening my problem-solvi
 
 ---
 
-## Featured Projecta
+## Featured Projects
 
 ### 📄 Ask My Docs
 
